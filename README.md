@@ -2,7 +2,20 @@
 
 # 👋 Hello World!!!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=650&lines=Hey+There!+I'm+Heer+Patel;B.Tech+IT+Student;AI+%26+Technology+Explorer;Building+AI+Powered+Projects" />
+
+<div align="center">
+
+<!-- 1. CYAN NEON -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=1000&color=00FFFF&center=true&vCenter=true&width=750&height=55&lines=Hey+There!+I'm+Heer+Patel" />
+
+<!-- 2. PURPLE GALAXY -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=27&duration=2500&pause=1000&color=BF00FF&center=true&vCenter=true&width=750&height=55&lines=B.Tech+IT+Student" />
+
+<!-- 3. CYBERPUNK -->
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=25&duration=2500&pause=1000&color=FF00FF&center=true&vCenter=true&width=850&height=55&lines=AI+%26+Technology+Explorer" />
+
+<!-- 4. RED HACKER -->
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=27&duration=2500&pause=1000&color=FF3131&center=true&vCenter=true&width=850&height=55&lines=Build+AI+Powered+Projects" />
 
 ![AI](https://img.shields.io/badge/AI-Explorer-00D9FF?style=for-the-badge&logo=openai&logoColor=white) ![Technology](https://img.shields.io/badge/Technology-Innovator-9333FF?style=for-the-badge&logo=googlechrome&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Developer-FF00FF?style=for-the-badge&logo=github&logoColor=white)
 
