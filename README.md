@@ -4,6 +4,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=650&lines=I'm+Heer+Patel;Microsoft+Student+Ambassador;B.Tech+IT+Student;Software+Engineering+Enthusiast;Open+Source+Enthusiast" />
 
+![AI](https://img.shields.io/badge/AI-Explorer-00D9FF?style=for-the-badge&logo=openai&logoColor=white)
+
+![Technology](https://img.shields.io/badge/Technology-Innovator-9333FF?style=for-the-badge&logo=googlechrome&logoColor=white)
+
+![GitHub](https://img.shields.io/badge/GitHub-Developer-FF00FF?style=for-the-badge&logo=github&logoColor=white)
+
 </div>
 
 ---
