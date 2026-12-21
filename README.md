@@ -23,6 +23,8 @@
 
 ---
 
+<div align="right">
+
 ## 👨‍💻 About Me
 
 Hi! I'm **Heer Patel**, a B.Tech in Information Technology Student specializing in **Artificial Intelligence & Machine Learning**.
@@ -36,6 +38,8 @@ Hi! I'm **Heer Patel**, a B.Tech in Information Technology Student specializing 
 - 🛠️ Building projects and exploring new technologies
 
 ---
+
+<div align="right">
 
 ## 🚀 Microsoft Student Ambassador
 
