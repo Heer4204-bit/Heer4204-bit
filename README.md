@@ -61,6 +61,7 @@ I'm proud to be a **Microsoft Student Ambassador**, where I participate in techn
 [![Prompt Design in Vertex AI](./prompt-design-in-vertex-ai-skill-badge.png)](https://www.credly.com/badges/afd7a76d-b413-4712-8e53-da3355014730/public_url)
 
 **Google Cloud • Machine Learning & AI**
+
 🔗[Verify Credential on Credly](https://www.credly.com/badges/afd7a76d-b413-4712-8e53-da3355014730/public_url)
 
 ---
