@@ -23,7 +23,7 @@
 
 ---
 
-<div align="right">
+<div align="left">
 
 ## 👨‍💻 About Me
 
@@ -39,7 +39,7 @@ Hi! I'm **Heer Patel**, a B.Tech in Information Technology Student specializing 
 
 ---
 
-<div align="right">
+<div align="left">
 
 ## 🚀 Microsoft Student Ambassador
 
@@ -49,7 +49,7 @@ I'm proud to be a **Microsoft Student Ambassador**, where I participate in techn
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+<div align="left">
 
 <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,git,github,vscode,mysql" />
 
